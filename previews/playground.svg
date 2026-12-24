@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Playground</title><rect width="600" height="800" fill="#e3efa2"/><rect transform="translate(126 196) rotate(0)" x="-54" y="-54" width="108" height="108" fill="#162738"/>
+<circle cx="300" cy="196" r="60" fill="#e465ad"/>
+<rect transform="translate(474 196) rotate(30)" x="-54" y="-54" width="108" height="108" fill="#6756ec"/>
+<circle cx="126" cy="338" r="60" fill="#162738"/>
+<rect transform="translate(300 338) rotate(60)" x="-54" y="-54" width="108" height="108" fill="#e465ad"/>
+<circle cx="474" cy="338" r="60" fill="#6756ec"/>
+<rect transform="translate(126 480) rotate(90)" x="-54" y="-54" width="108" height="108" fill="#162738"/>
+<circle cx="300" cy="480" r="60" fill="#e465ad"/>
+<rect transform="translate(474 480) rotate(120)" x="-54" y="-54" width="108" height="108" fill="#6756ec"/>
+<circle cx="126" cy="622" r="60" fill="#162738"/>
+<rect transform="translate(300 622) rotate(150)" x="-54" y="-54" width="108" height="108" fill="#e465ad"/>
+<circle cx="474" cy="622" r="60" fill="#6756ec"/>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#162738">PL   /   08</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#162738">PLAYGROUND</text></svg>

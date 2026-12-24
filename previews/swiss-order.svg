@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Swiss Order</title><rect width="600" height="800" fill="#faf5eb"/><text x="36" y="174" font-family="Inter, sans-serif" font-size="102" font-weight="800" fill="#191919">Swiss</text>
+<text x="36" y="270" font-family="Inter, sans-serif" font-size="102" font-weight="800" fill="#191919">Order</text>
+<circle cx="392" cy="470" r="168" fill="#f33f1c"/>
+<rect transform="translate(300 672) rotate(0)" x="-264" y="-3" width="528" height="6" fill="#191919"/>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#191919">PL   /   13</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#191919">SWISS ORDER</text></svg>

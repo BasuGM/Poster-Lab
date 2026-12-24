@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Spectrum</title><rect width="600" height="800" fill="#260e40"/><rect transform="translate(300 400) rotate(0)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(7.8)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(15.7)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(23.5)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(31.3)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(39.1)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(47)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(54.8)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(62.6)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(70.4)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(78.3)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(86.1)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(93.9)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(101.7)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(109.6)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(117.4)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(125.2)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(133)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(140.9)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(148.7)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<rect transform="translate(300 400) rotate(156.5)" x="-268" y="-22" width="536" height="44" fill="#b6f371"/>
+<rect transform="translate(300 400) rotate(164.3)" x="-268" y="-22" width="536" height="44" fill="#7d6bff"/>
+<rect transform="translate(300 400) rotate(172.2)" x="-268" y="-22" width="536" height="44" fill="#f563ba"/>
+<circle cx="300" cy="400" r="96" fill="#260e40"/>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#7d6bff">PL   /   12</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#7d6bff">SPECTRUM</text></svg>

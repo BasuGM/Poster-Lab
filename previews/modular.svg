@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Modular</title><rect width="600" height="800" fill="#e7e3fa"/><rect transform="translate(120 200) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#1c2249"/>
+<rect transform="translate(300 200) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#6860fa"/>
+<rect transform="translate(480 200) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#fc6145"/>
+<rect transform="translate(120 380) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#1c2249"/>
+<rect transform="translate(300 380) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#6860fa"/>
+<rect transform="translate(480 380) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#fc6145"/>
+<rect transform="translate(120 560) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#1c2249"/>
+<rect transform="translate(300 560) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#6860fa"/>
+<rect transform="translate(480 560) rotate(0)" x="-83" y="-83" width="166" height="166" fill="#fc6145"/>
+<text x="54" y="240" font-family="Inter, sans-serif" font-size="98" font-weight="800" fill="#e7e3fa">M</text>
+<text x="232" y="424" font-family="Inter, sans-serif" font-size="86" font-weight="800" fill="#e7e3fa">09</text>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#1c2249">PL   /   14</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#1c2249">MODULAR</text></svg>

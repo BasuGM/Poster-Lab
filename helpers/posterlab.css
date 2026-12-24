@@ -1,0 +1,30 @@
+:root {
+ --paper:#fff; --ink:#000; --desk:#f7f7f5; --line:#e6e6e6;
+ --type:#dceeb1; --form:#c5b0f4; --colour:#f3c9b6; --grid:#c8e6cd;
+ --gutter:clamp(24px,4vw,48px); --section:96px; --gap:24px;
+ --sans:figmaSans,"Instrument Sans",sans-serif; --mono:figmaMono,"Geist Mono",monospace;
+ --ease:cubic-bezier(.2,.75,.25,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 var(--sans)}
+button,input,select{font:inherit;color:inherit}
+.wrap{width:min(1280px,100% - 2 * var(--gutter));margin-inline:auto}
+.display,.section-title{font-weight:340;margin:0;text-wrap:balance}
+.display{font-size:clamp(48px,7vw,86px);line-height:1;letter-spacing:-.02em}
+.section-title{font-size:clamp(36px,5vw,64px);line-height:1.1;letter-spacing:-.015em}
+.eyebrow{font:400 12px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.story{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:var(--gap);padding:var(--gutter);border-radius:24px;margin-block:var(--section);background:var(--theme)}
+.pill,.icon{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid;border-radius:50px;background:white;padding:0 20px;transition:background-color 150ms,color 150ms}
+.icon{width:44px;padding:0}
+.primary,.pill[aria-pressed=true]{background:black;color:white;border-color:black}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;box-shadow:0 0 0 5px white,0 0 0 7px black}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.poster{width:100%;aspect-ratio:3/4;display:block;transition:transform 220ms var(--ease)}
+@media(hover:hover){.gallery a:hover .poster{transform:scale(1.025)}}
+.workspace{display:grid;grid-template-columns:200px minmax(0,1fr) 300px;height:calc(100dvh - 64px)}
+.workspace>aside{overflow:auto;padding:24px}
+.stage{min-height:0;background:var(--desk);display:grid;place-items:center}
+@media(max-width:1100px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:960px){.workspace{height:auto;grid-template-columns:1fr}.story{grid-template-columns:1fr}}
+@media(max-width:680px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

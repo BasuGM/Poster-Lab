@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Daybreak</title><rect width="600" height="800" fill="#fff0cf"/><circle cx="300" cy="386" r="260" fill="#821144"/>
+<rect transform="translate(300 536) rotate(0)" x="-260" y="-150" width="520" height="300" fill="#821144"/>
+<circle cx="300" cy="386" r="225" fill="#ed4a33"/>
+<rect transform="translate(300 536) rotate(0)" x="-225" y="-150" width="450" height="300" fill="#ed4a33"/>
+<circle cx="300" cy="386" r="190" fill="#ffa441"/>
+<rect transform="translate(300 536) rotate(0)" x="-190" y="-150" width="380" height="300" fill="#ffa441"/>
+<circle cx="300" cy="386" r="155" fill="#fff0cf"/>
+<rect transform="translate(300 536) rotate(0)" x="-155" y="-150" width="310" height="300" fill="#fff0cf"/>
+<circle cx="300" cy="386" r="120" fill="#821144"/>
+<rect transform="translate(300 536) rotate(0)" x="-120" y="-150" width="240" height="300" fill="#821144"/>
+<circle cx="300" cy="386" r="85" fill="#ed4a33"/>
+<rect transform="translate(300 536) rotate(0)" x="-85" y="-150" width="170" height="300" fill="#ed4a33"/>
+<circle cx="300" cy="386" r="50" fill="#ffa441"/>
+<rect transform="translate(300 536) rotate(0)" x="-50" y="-150" width="100" height="300" fill="#ffa441"/>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#821144">PL   /   11</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#821144">DAYBREAK</text></svg>

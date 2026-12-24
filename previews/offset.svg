@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Offset</title><rect width="600" height="800" fill="#eafe71"/><rect transform="translate(196 224) rotate(0)" x="-154" y="-115" width="308" height="230" fill="#444ce2"/>
+<rect transform="translate(406 476) rotate(0)" x="-154" y="-120" width="308" height="240" fill="#ff6748"/>
+<text x="44" y="378" font-family="Archivo, sans-serif" font-size="150" font-weight="800" fill="#171717">Off</text>
+<text x="208" y="624" font-family="Archivo, sans-serif" font-size="156" font-weight="800" fill="#171717">set</text>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#171717">PL   /   15</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#171717">OFFSET</text></svg>

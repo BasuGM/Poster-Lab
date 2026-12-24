@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Chromatic</title><rect width="600" height="800" fill="#1925a9"/><circle cx="96" cy="196" r="78" fill="#f7496b"/>
+<circle cx="232" cy="196" r="78" fill="#fbe05e"/>
+<circle cx="368" cy="196" r="78" fill="#fef3ce"/>
+<circle cx="504" cy="196" r="78" fill="#f7496b"/>
+<circle cx="96" cy="332" r="78" fill="#fef3ce"/>
+<circle cx="232" cy="332" r="78" fill="#f7496b"/>
+<circle cx="368" cy="332" r="78" fill="#fbe05e"/>
+<circle cx="504" cy="332" r="78" fill="#fef3ce"/>
+<circle cx="96" cy="468" r="78" fill="#fbe05e"/>
+<circle cx="232" cy="468" r="78" fill="#fef3ce"/>
+<circle cx="368" cy="468" r="78" fill="#f7496b"/>
+<circle cx="504" cy="468" r="78" fill="#fbe05e"/>
+<circle cx="96" cy="604" r="78" fill="#f7496b"/>
+<circle cx="232" cy="604" r="78" fill="#fbe05e"/>
+<circle cx="368" cy="604" r="78" fill="#fef3ce"/>
+<circle cx="504" cy="604" r="78" fill="#f7496b"/>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#f7496b">PL   /   10</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#f7496b">CHROMATIC</text></svg>

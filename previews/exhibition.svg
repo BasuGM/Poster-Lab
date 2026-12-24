@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><title>Exhibition</title><rect width="600" height="800" fill="#133c36"/><text x="36" y="176" font-family="Archivo, sans-serif" font-size="112" font-weight="800" fill="#f1facf">Objects</text>
+<rect transform="translate(72 414) rotate(0)" x="-31" y="-175" width="62" height="350" fill="#bdde94"/>
+<rect transform="translate(148 414) rotate(0)" x="-31" y="-157.5" width="62" height="315" fill="#f36d4c"/>
+<rect transform="translate(224 414) rotate(0)" x="-31" y="-156" width="62" height="312" fill="#bdde94"/>
+<rect transform="translate(300 414) rotate(0)" x="-31" y="-172" width="62" height="344" fill="#f36d4c"/>
+<rect transform="translate(376 414) rotate(0)" x="-31" y="-191" width="62" height="382" fill="#bdde94"/>
+<rect transform="translate(452 414) rotate(0)" x="-31" y="-195" width="62" height="390" fill="#f36d4c"/>
+<rect transform="translate(528 414) rotate(0)" x="-31" y="-181" width="62" height="362" fill="#bdde94"/>
+<text x="344" y="686" font-family="Geist Mono, monospace" font-size="62" font-weight="600" fill="#f1facf">01—16</text>
+<text x="36" y="50" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#f1facf">PL   /   16</text>
+<text x="36" y="766" font-family="Geist Mono, monospace" font-size="14" font-weight="500" fill="#f1facf">EXHIBITION</text></svg>
